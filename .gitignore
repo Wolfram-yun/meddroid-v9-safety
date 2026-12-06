@@ -1,0 +1,28 @@
+# Python / virtualenv
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+
+# Logs and run state
+*.log
+*.out
+gemini_daily_count.json
+state.jsonl
+
+# Data (synthesised / downloaded, large or in-progress)
+data_*/
+*.jsonl
+*.parquet
+*.gguf
+*.bin
+*.safetensors
+outputs/
+exports/
+eval_*/
+
+# OS / editor
+.DS_Store
+.idea/
+.vscode/
